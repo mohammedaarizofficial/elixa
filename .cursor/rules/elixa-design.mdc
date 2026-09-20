@@ -1,0 +1,17 @@
+---
+description: 
+globs: **/*.tsx, app/globals.css
+alwaysApply: false
+---
+
+---
+globs: **/*.tsx,app/globals.css
+alwaysApply: false
+---
+# Elixa design system
+- Tone: editorial, refined, warm, modern, minimal, sensory, premium. NOT generic SaaS, ecommerce, Fragrantica-like, or gold-heavy luxury.
+- Colors: use tokens/CSS variables in `app/globals.css` (light + dark). Never hardcode hex. Every component must work in both themes.
+- French blue is a subtle secondary accent only, never the primary CTA color. Warm neutrals + dusty rose + muted amber lead.
+- Type: grotesk sans for UI/body; high-contrast serif for editorial headings and fragrance names.
+- Prefer whitespace, thin borders, restrained shadows. No heavy gradients, glassmorphism, or emoji UI.
+- Match the existing homepage spacing, radius, and typographic scale before inventing new ones.

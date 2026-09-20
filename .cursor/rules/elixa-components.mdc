@@ -1,0 +1,17 @@
+---
+description: 
+globs: components/**/*.tsx, app/**/*.tsx
+alwaysApply: false
+---
+
+---
+globs: components/**,app/**/*.tsx
+alwaysApply: false
+---
+# Components, Tailwind, a11y, responsive
+- Server Components by default. Add "use client" only for state, effects, or browser APIs; push it to the smallest leaf component.
+- Components: named exports, typed props interface, one component per file, under ~200 lines. Extract when repeated.
+- Tailwind utilities only; use `cn()` for conditionals. No inline styles or arbitrary values unless a token doesn't exist.
+- Mobile-first; verify layout at 375px, 768px, and desktop. No horizontal scroll.
+- Semantic HTML (nav, main, section, button vs a). Visible focus states. Icon-only buttons need aria-label. Images need alt. Meet WCAG AA contrast in both themes.
+- Interactive controls (sliders, filters) must be keyboard-operable and labelled.

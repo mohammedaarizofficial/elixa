@@ -1,0 +1,16 @@
+---
+description: 
+globs: app/**, lib/**, types/**, data/**
+alwaysApply: false
+---
+
+---
+globs: app/**,lib/**,types/**,data/**
+alwaysApply: false
+---
+# Next.js + TypeScript
+- App Router only. Routes in `app/`, shared logic in `lib/`, shared types in `types/index.ts`, mock data in `data/`.
+- Strict TypeScript. No `any`; use `unknown` + narrowing. Prefer type inference; export types from `types/`.
+- Use `next/image` and `next/link`. Use `next-themes` for theming.
+- Keep data access behind small functions (e.g. `getFragrances()`) so mock data can later be swapped for DB/API without touching UI.
+- No default exports except Next.js required files (page, layout, etc.).

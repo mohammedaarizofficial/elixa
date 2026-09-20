@@ -1,0 +1,18 @@
+---
+description: 
+globs: lib/ranking/**, app/rankings/**, types/**
+alwaysApply: false
+---
+
+---
+globs: lib/ranking/**,app/rankings/**,types/**
+alwaysApply: false
+---
+# Elixa Index / ranking architecture
+- Score = weighted average of scent, longevity, sillage. Defaults: 0.40 / 0.30 / 0.30.
+- Normalize weights by their sum (never assume they add to 100). Handle all-zero weights safely.
+- All logic lives in pure, side-effect-free functions in `lib/ranking/` (e.g. `computeElixaScore`, `rankFragrances(fragrances, weights)`). UI never computes scores inline.
+- Presets (default, longevity-first, etc.) are data in `lib/ranking/presets.ts`.
+- Subscores use the scale already defined in `types/index.ts`; do not change scale without asking.
+- Weights are UI state now; design for later persistence per user, but don't build persistence.
+- Keep functions unit-testable. Propose a test runner before adding one.

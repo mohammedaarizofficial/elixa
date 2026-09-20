@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+---
+
+---
+alwaysApply: true
+---
+# Elixa core
+- Elixa: premium fragrance discovery/ranking platform. Core feature: the Elixa Index (transparent, user-weightable score).
+- Stage: FRONTEND FOUNDATION. Use mock data in `data/`. Do NOT build backend, DB, auth, API routes or Prisma unless explicitly asked.
+- Stack: Next.js App Router, React, TypeScript, Tailwind, shadcn/ui (only when useful), lucide-react, next-themes, npm.
+- Do not add dependencies without asking. Prefer what exists.
+- Change only what was asked. No drive-by refactors, renames, or file moves.
+- Reuse existing components/utilities (`cn()` in `lib/utils.ts`, types in `types/index.ts`) before creating new ones.
+- There is no Community page/feed. Community = reviews + ratings attached to fragrance pages, surfaced on Home.
+- Validate with `npx tsc --noEmit` and `npm run lint`. Do not run `npm run build` or start servers unless asked.
+- The homepage is the visual source of truth for all new pages.

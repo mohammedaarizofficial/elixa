@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/* ─── Light theme (default) ─── */
+:root {
+  --background: #f8f6f1;
+  --surface: #fffefb;
+  --elevated: #f2ede3;
+  --foreground: #242321;
+  --muted: #77736c;
+  --border: #ddd8ce;
+  --dusty-rose: #b58c8c;
+  --soft-blush: #e7d8d3;
+  --muted-amber: #b58a52;
+  --deep-brown: #4a3828;
+  --french-blue: #5ea3bd;
+  --soft-french-blue: #dceaf0;
+  --very-soft-french-blue: #edf4f6;
+  --hero-card: #4a3828;
+  --cta-primary-bg: #242321;
+  --cta-primary-fg: #f8f6f1;
+  --primary:#f2eee6;
+  --hero-title:#5ea3bd;
+  --pink-amber:#b58c8c;
+}
+
+/* ─── Dark theme ─── */
+.dark {
+  --background: #11100f;
+  --surface: #191715;
+  --elevated: #24201c;
+  --foreground: #f2eee6;
+  --muted: #a9a197;
+  --border: #38322b;
+  --dusty-rose: #a98282;
+  --soft-blush: #5c393c;
+  --muted-amber: #c39a5b;
+  --deep-brown: #d8c4a0;
+  --french-blue: #6aadb8;
+  --soft-french-blue: #2a3a3e;
+  --very-soft-french-blue: #1e282b;
+  --hero-card: #5c393c;
+  --cta-primary-bg: #f2eee6;
+  --cta-primary-fg: #11100f;
+  --primary:#f2eee6;
+  --hero-title:#f2eee6;
+  --pink-amber:#c39a5b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-dusty-rose: var(--dusty-rose);
+  --color-soft-blush: var(--soft-blush);
+  --color-muted-amber: var(--muted-amber);
+  --color-deep-brown: var(--deep-brown);
+  --color-french-blue: var(--french-blue);
+  --color-soft-french-blue: var(--soft-french-blue);
+  --color-very-soft-french-blue: var(--very-soft-french-blue);
+  --color-hero-card: var(--hero-card);
+  --color-cta-primary-bg: var(--cta-primary-bg);
+  --color-cta-primary-fg: var(--cta-primary-fg);
+  --color-primary: var(--primary);
+  --color-hero-title: var(--hero-title);
+  --color-pink-amber: var(--pink-amber);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-instrument-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-serif {
+  font-family: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+  outline: 2px solid var(--french-blue);
+  outline-offset: 2px;
+}

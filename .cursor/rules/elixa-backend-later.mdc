@@ -1,0 +1,6 @@
+---
+description: 
+alwaysApply: false
+---
+
+Use when the task involves PostgreSQL, Prisma, database schema, API routes, authentication, server-side data access, replacing mock data, Docker deployment, or backend architecture.
